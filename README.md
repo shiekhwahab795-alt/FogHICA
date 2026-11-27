@@ -102,13 +102,4 @@ Saved to Google Drive: run JSON files, tables (CSV / LaTeX / Excel), figures (PN
 
 Python 3.10+, PyTorch, Flower (`flwr>=1.8`), XGBoost (`>=2.0`), scikit-learn, Opacus, PyArrow, pandas, numpy, scipy, matplotlib, kagglehub. Missing packages are installed automatically in Step 1.
 
-## Citation
 
-```bibtex
-@article{wahab2026foghica,
-  title   = {Scalable, privacy-preserving intrusion detection for the Internet of Things through
-             fog-assisted hierarchical federated learning with prior-calibrated training},
-  author  = {Wahab, Sheikh Abdul and Saadia, Ayesha and Tariq, Noshina and Rana, Muhammad Rizwan Rashid},
-  year    = {2026}
-}
-```

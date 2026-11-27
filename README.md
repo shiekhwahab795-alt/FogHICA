@@ -3,13 +3,6 @@
 
 **Scalable, Privacy-Preserving Intrusion Detection for the Internet of Things through Fog-Assisted Hierarchical Federated Learning with Prior-Calibrated Training**
 
-Official code for the paper submitted to *PeerJ Computer Science*.
-
-> Sheikh Abdul Wahab†, Ayesha Saadia\*, Noshina Tariq†, Muhammad Rizwan Rashid Rana†
-> † Equal contribution · \* Corresponding author: ayeshasaadia23@gmail.com
-
----
-
 ## Overview
 
 FogHiCA is a **fog-assisted hierarchical federated learning** framework for IoT intrusion detection:
